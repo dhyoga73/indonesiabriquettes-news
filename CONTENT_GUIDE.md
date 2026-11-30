@@ -44,7 +44,7 @@ Every article sets `"image"` to ONE photo from `images/catalog.json` (real photo
 | images/coconut-charcoal-mixing-machine.jpg | mixer blending charcoal powder with binder |
 | images/coconut-charcoal-briquette-extruder.jpg | extruder pressing charcoal strands |
 | images/coconut-charcoal-drying-racks.jpg | drying racks with trays |
-| images/coconut-charcoal-briquettes-stacked-trays.jpg | stacked trays of briquettes on a cart |
+| images/coconut-charcoal-briquettes-stacked-trays.jpg | stacked trays of briquettes on a cart — used 2026-11-30 |
 | images/coconut-charcoal-briquette-drying-oven.jpg | tray going into a drying oven |
 | images/coconut-charcoal-packed-pallets-warehouse.jpg | shrink-wrapped pallets in the warehouse |
 | images/coconut-charcoal-briquette-production-hall.jpg | production hall overview |
@@ -76,7 +76,7 @@ Every article sets `"image"` to ONE photo from `images/catalog.json` (real photo
 Mark used topics in `topics-used.md`.
 1. Natural coconut shisha charcoal vs quick-light charcoal → natural coconut shisha charcoal (DONE 2026-11-23)
 2. How to vet an Indonesian coconut charcoal supplier (due-diligence checklist) → coconut charcoal supplier Indonesia (DONE 2026-11-26)
-3. Hardwood vs coconut shell BBQ briquettes: buyer comparison → coconut BBQ briquettes
+3. Hardwood vs coconut shell BBQ briquettes: buyer comparison → coconut BBQ briquettes (DONE 2026-11-30)
 4. Keeping coconut charcoal dry from factory to container → coconut charcoal moisture
 5. What ash colour and ash content tell shisha charcoal buyers → shisha charcoal ash content
 6. HS codes and export documents for coconut charcoal briquettes from Indonesia → coconut charcoal HS code
