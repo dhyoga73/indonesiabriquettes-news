@@ -36,7 +36,7 @@ Every article sets `"image"` to ONE photo from `images/catalog.json` (real photo
 | File | Shows |
 | --- | --- |
 | images/coconut-charcoal-cubes-drying-tray.jpg | cubes on a wooden drying tray |
-| images/coconut-charcoal-cube-burning-check.jpg | cube glowing on an electric heater (burning check) — used 2026-11-23 |
+| images/coconut-charcoal-cube-burning-check.jpg | cube glowing on an electric heater (burning check) — used 2026-11-23, 2026-12-07 |
 | images/coconut-charcoal-cubes-cutting-line.jpg | freshly cut cubes on the cutting line |
 | images/coconut-charcoal-cube-cutting-machine.jpg | cube cutting machine |
 | images/coconut-charcoal-cube-weight-check.jpg | single cube on a digital scale |
@@ -78,7 +78,7 @@ Mark used topics in `topics-used.md`.
 2. How to vet an Indonesian coconut charcoal supplier (due-diligence checklist) → coconut charcoal supplier Indonesia (DONE 2026-11-26)
 3. Hardwood vs coconut shell BBQ briquettes: buyer comparison → coconut BBQ briquettes (DONE 2026-11-30)
 4. Keeping coconut charcoal dry from factory to container → coconut charcoal moisture (DONE 2026-12-03)
-5. What ash colour and ash content tell shisha charcoal buyers → shisha charcoal ash content
+5. What ash colour and ash content tell shisha charcoal buyers → shisha charcoal ash content (DONE 2026-12-07)
 6. HS codes and export documents for coconut charcoal briquettes from Indonesia → coconut charcoal HS code
 7. Why hexagonal BBQ briquettes have a central hole → hexagonal charcoal briquettes
 8. Lab tests to request for coconut charcoal and common test methods → coconut charcoal lab test

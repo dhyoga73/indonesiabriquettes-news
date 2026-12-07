@@ -6,3 +6,4 @@
 | 2026-11-26 | how-to-vet-a-coconut-charcoal-supplier-in-indonesia | coconut charcoal supplier in Indonesia |
 | 2026-11-30 | hardwood-vs-coconut-bbq-briquettes-buyer-comparison | coconut BBQ briquettes |
 | 2026-12-03 | coconut-charcoal-moisture-factory-to-container | coconut charcoal moisture |
+| 2026-12-07 | shisha-charcoal-ash-content-and-ash-colour | shisha charcoal ash content |
