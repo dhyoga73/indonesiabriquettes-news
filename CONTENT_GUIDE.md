@@ -46,7 +46,7 @@ Every article sets `"image"` to ONE photo from `images/catalog.json` (real photo
 | images/coconut-charcoal-drying-racks.jpg | drying racks with trays |
 | images/coconut-charcoal-briquettes-stacked-trays.jpg | stacked trays of briquettes on a cart — used 2026-11-30 |
 | images/coconut-charcoal-briquette-drying-oven.jpg | tray going into a drying oven — used 2026-12-03 |
-| images/coconut-charcoal-packed-pallets-warehouse.jpg | shrink-wrapped pallets in the warehouse |
+| images/coconut-charcoal-packed-pallets-warehouse.jpg | shrink-wrapped pallets in the warehouse — used 2026-12-10 |
 | images/coconut-charcoal-briquette-production-hall.jpg | production hall overview |
 | images/coconut-shell-charcoal-grinding-machine.jpg | grinding machine and cyclone |
 | images/coconut-charcoal-final-inspection-area.jpg | "Final inspection area" sign on the line — used 2026-11-26 |
@@ -79,7 +79,7 @@ Mark used topics in `topics-used.md`.
 3. Hardwood vs coconut shell BBQ briquettes: buyer comparison → coconut BBQ briquettes (DONE 2026-11-30)
 4. Keeping coconut charcoal dry from factory to container → coconut charcoal moisture (DONE 2026-12-03)
 5. What ash colour and ash content tell shisha charcoal buyers → shisha charcoal ash content (DONE 2026-12-07)
-6. HS codes and export documents for coconut charcoal briquettes from Indonesia → coconut charcoal HS code
+6. HS codes and export documents for coconut charcoal briquettes from Indonesia → coconut charcoal HS code (DONE 2026-12-10)
 7. Why hexagonal BBQ briquettes have a central hole → hexagonal charcoal briquettes
 8. Lab tests to request for coconut charcoal and common test methods → coconut charcoal lab test
 9. Shipping charcoal by sea: dangerous-goods questions importers should ask → charcoal dangerous goods shipping
