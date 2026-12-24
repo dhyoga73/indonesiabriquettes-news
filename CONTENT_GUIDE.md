@@ -37,7 +37,7 @@ Every article sets `"image"` to ONE photo from `images/catalog.json` (real photo
 | --- | --- |
 | images/coconut-charcoal-cubes-drying-tray.jpg | cubes on a wooden drying tray |
 | images/coconut-charcoal-cube-burning-check.jpg | cube glowing on an electric heater (burning check) — used 2026-11-23, 2026-12-07 |
-| images/coconut-charcoal-cubes-cutting-line.jpg | freshly cut cubes on the cutting line |
+| images/coconut-charcoal-cubes-cutting-line.jpg | freshly cut cubes on the cutting line — used 2026-12-24 |
 | images/coconut-charcoal-cube-cutting-machine.jpg | cube cutting machine |
 | images/coconut-charcoal-cube-weight-check.jpg | single cube on a digital scale — used 2026-12-17 |
 | images/coconut-shell-charcoal-raw-material-weighing.jpg | sack of raw coconut shell charcoal on a scale |
@@ -83,7 +83,7 @@ Mark used topics in `topics-used.md`.
 7. Why hexagonal BBQ briquettes have a central hole → hexagonal charcoal briquettes (DONE 2026-12-14)
 8. Lab tests to request for coconut charcoal and common test methods → coconut charcoal lab test (DONE 2026-12-17)
 9. Shipping charcoal by sea: dangerous-goods questions importers should ask → charcoal dangerous goods shipping (DONE 2026-12-21)
-10. Planning a first order for a private-label shisha charcoal brand → private label shisha charcoal
+10. Planning a first order for a private-label shisha charcoal brand → private label shisha charcoal (DONE 2026-12-24)
 11. How many cartons fit in a 20ft container (approximate, confirm per packaging) → coconut charcoal container load
 12. Pre-shipment inspection for coconut charcoal → charcoal pre-shipment inspection
 13. Writing an RFQ for shisha charcoal → shisha charcoal RFQ
